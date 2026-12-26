@@ -39,12 +39,14 @@ The project uses only HTML, CSS and browser JavaScript. It needs no framework, p
 
 ## Publish with GitHub Pages
 
+Repository: <https://github.com/dhiatriki/dhia-portfolio-web-project>
+
 The workflow in `.github/workflows/pages.yml` deploys the project when changes are pushed to the `main` branch.
 
 1. In this repository, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source.
 2. Wait for the **Deploy to GitHub Pages** action to finish, then copy the published URL from the deployment summary.
 
-The GitHub Pages URL cannot be known until the repository is created and deployed.
+The published website URL will be available after GitHub Pages is enabled and the workflow deploys successfully.
 
 ## Contact form
 
